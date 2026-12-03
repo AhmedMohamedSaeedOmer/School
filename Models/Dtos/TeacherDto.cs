@@ -2,10 +2,9 @@
 {
     public class TeacherDto
     {
-        internal object salary;
-        internal object age;
-
-        public object Name;
-        public object Id;
+        public string Name { get; set; } = string.Empty;
+        public decimal Salary { get; set; }
+        public int age { get; set; }
+       
     }
 }
